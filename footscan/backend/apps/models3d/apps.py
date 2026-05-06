@@ -1,0 +1,7 @@
+from django.apps import AppConfig
+
+
+class Models3dConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name  = "apps.models3d"
+    label = "models3d"
